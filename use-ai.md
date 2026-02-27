@@ -24,7 +24,7 @@ Xem chi tiết:
 
 Ví dụ:
 
-- ![CLAUDE.md](./CLAUDE.md)
+- [CLAUDE.md](./CLAUDE.md)
 
 ---
 
@@ -55,7 +55,7 @@ Xem ví dụ ảnh:
 
 AI sẽ sinh ra:
 
-- 👉![system_requirements](./system_requirements.md)
+- 👉[system_requirements](./system_requirements.md)
 
 Ảnh minh họa output:
 
